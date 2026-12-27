@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Add `RoomHub`, `RoomConfig`, `Member`, `rooms` and `CloseCodes`: Ktor WebSocket rooms with presence events, member, message and rate limits, bounded per-member queues and clean shutdown.
 - Initial project structure from the factory utility template.
